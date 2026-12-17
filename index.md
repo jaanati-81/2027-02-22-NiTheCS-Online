@@ -24,7 +24,7 @@ layout: workshop
 
 {% assign isOfficial = site.official_curricula | has: site.carpentry %}
 
-{% if page.venue == "FIXME" or
+{% if page.venue == "Online" or
       page.address == "FIXME" or
       page.country == "FIXME" or
       page.language == "FIXME" or
