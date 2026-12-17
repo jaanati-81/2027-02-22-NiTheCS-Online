@@ -25,15 +25,15 @@ layout: workshop
 {% assign isOfficial = site.official_curricula | has: site.carpentry %}
 
 {% if page.venue == "Online" or
-      page.address == "FIXME" or
-      page.country == "FIXME" or
-      page.language == "FIXME" or
+      page.address == "National Institute for Theoretical and Computational Sciences" or
+      page.country == "South Africa" or
+      page.language == "English" or
       page.latitude == "FIXME" or
       page.longitude == "FIXME" or
       page.humandate == "FIXME" or
       page.humantime == "FIXME" or
-      page.startdate == "FIXME" or
-      page.enddate == "FIXME" %}
+      page.startdate == "22/02/2027" or
+      page.enddate == "25/02/2027" %}
       {% assign fixmes = true %}
 {% endif %}
 
